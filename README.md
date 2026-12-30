@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Nihaarika-11/DSA_Preperation/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Nihaarika-11/DSA_Preperation/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/Nihaarika-11/DSA_Preperation/tree/master/0977-squares-of-a-sorted-array) |
+| [1480-running-sum-of-1d-array](https://github.com/Nihaarika-11/DSA_Preperation/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nihaarika-11/DSA_Preperation/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Nihaarika-11/DSA_Preperation/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
